@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/shreya-200701/LeetCode_questions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1668-maximum-repeating-substring](https://github.com/shreya-200701/LeetCode_questions/tree/master/1668-maximum-repeating-substring) |
 | [2833-furthest-point-from-origin](https://github.com/shreya-200701/LeetCode_questions/tree/master/2833-furthest-point-from-origin) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shreya-200701/LeetCode_questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shreya-200701/LeetCode_questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1048-longest-string-chain](https://github.com/shreya-200701/LeetCode_questions/tree/master/1048-longest-string-chain) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/shreya-200701/LeetCode_questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shreya-200701/LeetCode_questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Minimum Spanning Tree
 |  |
 | ------- |

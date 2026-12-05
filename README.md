@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/shreya-200701/LeetCode_questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/shreya-200701/LeetCode_questions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/shreya-200701/LeetCode_questions/tree/master/0268-missing-number) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 | [0044-wildcard-matching](https://github.com/shreya-200701/LeetCode_questions/tree/master/0044-wildcard-matching) |
 ## Longest Increasing Subsequence
 |  |
@@ -338,4 +340,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shreya-200701/LeetCode_questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->

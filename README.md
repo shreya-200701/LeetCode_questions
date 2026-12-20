@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0062-unique-paths](https://github.com/shreya-200701/LeetCode_questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/shreya-200701/LeetCode_questions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/shreya-200701/LeetCode_questions/tree/master/0268-missing-number) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Memoization
 |  |
 | ------- |
@@ -348,8 +349,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0237-delete-node-in-a-linked-list) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Stack
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
+## Number Theory
+|  |
+| ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 <!---LeetCode Topics End-->

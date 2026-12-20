@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shreya-200701/LeetCode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shreya-200701/LeetCode_questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 | [1048-longest-string-chain](https://github.com/shreya-200701/LeetCode_questions/tree/master/1048-longest-string-chain) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/shreya-200701/LeetCode_questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreya-200701/LeetCode_questions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 | [0044-wildcard-matching](https://github.com/shreya-200701/LeetCode_questions/tree/master/0044-wildcard-matching) |
+| [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -344,4 +346,9 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
+| [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->

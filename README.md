@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 | [1048-longest-string-chain](https://github.com/shreya-200701/LeetCode_questions/tree/master/1048-longest-string-chain) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/shreya-200701/LeetCode_questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreya-200701/LeetCode_questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Minimum Spanning Tree
 |  |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/shreya-200701/LeetCode_questions/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/0237-delete-node-in-a-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/shreya-200701/LeetCode_questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Stack
 |  |
